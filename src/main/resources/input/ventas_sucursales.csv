@@ -1,0 +1,13 @@
+idVenta;sucursal;producto;categoria;cantidad;precioUnitario;fechaVenta
+V001;Santiago Centro;Pan Hallulla;Panaderia;10;1200;2026-08-19
+V002;Valparaiso;Leche Entera;Lacteos;8;1100;2026-08-19
+V003;Concepcion;Arroz Grado 1;Abarrotes;15;1350;2026-08-19
+V004;La Serena;Cafe Molido;Abarrotes;4;5200;2026-08-19
+V005;Santiago Centro;Yogurt Natural;Lacteos;20;650;2026-08-19
+V006;Valparaiso;Detergente 3L;Limpieza;3;8900;2026-08-19
+V007;Concepcion;Manzana Roja;Frutas;30;450;2026-08-19
+V008;La Serena;Pan Hallulla;Panaderia;12;1200;2026-08-19
+V009;Santiago Centro;Producto Sin Cantidad;Abarrotes;0;1000;2026-08-19
+V010;Valparaiso;Producto Precio Malo;Lacteos;5;-300;2026-08-19
+V011;Concepcion;Fecha Mala;Frutas;7;500;19-08-2026
+V012;La Serena;Cafe Molido;Abarrotes;2;5200;2026-08-19
